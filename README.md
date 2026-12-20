@@ -1,14 +1,17 @@
+<div align="center">
+
+<img src="imagens/logo-puc-rio.png" alt="PUC-Rio" width="100">
+
 # MVP de Análise de Dados e Boas Práticas
 
-**Título do projeto:** Classe de score de crédito, histórico de pagamento e endividamento
-
-**Nome:** Vinícius de Oliveira Cunha Ventura
-
-**Matrícula:** 4052026001771
-
+**Título do projeto:** Classe de score de crédito, histórico de pagamento e endividamento<br>
+**Nome:** Vinícius de Oliveira Cunha Ventura<br>
+**Matrícula:** 4052026001771<br>
 **Versão entregue:** v1.0, dezembro de 2026
 
 [Google Colab](https://colab.research.google.com/drive/12vUdMFgrEac-Y5vOKAyNwWtVWR6pkvNw?usp=sharing) · [Base no Kaggle](https://www.kaggle.com/datasets/parisrohan/credit-score-classification)
+
+</div>
 
 ## Objetivo
 
